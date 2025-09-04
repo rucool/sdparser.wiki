@@ -2,7 +2,7 @@
 
 # Contents
 - [Installation](#installation)
-- [API]()
+- [API](/API)
 - [Cookbook]()
 
 ## Installation
