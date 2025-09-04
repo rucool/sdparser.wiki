@@ -2,7 +2,7 @@
 
 # Contents
 - [Installation](#installation)
-- [API](/API)
-- [Cookbook]()
+- [API](https://github.com/rucool/sdparser/wiki/API)
+- [Cookbook](https://github.com/rucool/sdparser/wiki/Cookbook)
 
 ## Installation
