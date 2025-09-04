@@ -1,7 +1,8 @@
 # sdparser: Slocum Glider Surface Dialog Parser
 
 # Contents
-- [Installation]()
+- [Installation](#installation)
 - [API]()
 - [Cookbook]()
 
+## Installation
